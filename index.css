@@ -1,0 +1,80 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #f7f7f7;
+}
+
+header {
+    text-align: center;
+    padding: 20px;
+    background: #b60084;
+    color: white;
+}
+
+nav {
+    text-align: center;
+    margin-top: 15px;
+}
+
+nav a {
+    text-decoration: none;
+    padding: 10px 18px;
+    background: #ffe4f3;
+    border-radius: 8px;
+    margin: 5px;
+    color: #b60084;
+    font-weight: bold;
+
+    transition: background 0.3s, transform 0.3s;
+}
+
+nav a:hover { 
+    background: #b60084;
+    color: white;
+    transform: scale(1.1); 
+}
+
+nav a:active {
+    background: #6c004b;
+}
+
+nav a:focus {
+    outline: 3px solid #ffb7e3;
+}
+
+section {
+    width: 90%;
+    margin: 20px auto;
+    padding: 15px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 0 8px #bcbcbc;
+}
+
+.sprite {
+	background: url('imgs/social-media-logos-icons-set_69286-203 (1).avif') no-repeat -395px -216px;
+	width: 29px;
+	height: 33px;
+}
+
+.icon-share {
+    background-position: 0 0;
+}
+
+.icon-contact {
+    background-position: -64px 0;
+}
+
+.sprite:hover {
+    transform: rotate(10deg);
+}
+
+@keyframes appear {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+section {
+    animation: appear 1s ease-in-out;
+}

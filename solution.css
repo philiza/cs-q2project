@@ -1,0 +1,43 @@
+body {
+    font-family: Arial;
+    margin: 0;
+    background: #fafafa;
+}
+
+header {
+    background: #b60084;
+    padding: 20px;
+    color: white;
+    text-align: center;
+}
+
+nav {
+    text-align: center;
+    margin: 12px;
+}
+
+nav a {
+    background: #ffdaf2;
+    padding: 10px 15px;
+    border-radius: 8px;
+    margin: 5px;
+    text-decoration: none;
+    color: #b60084;
+    font-weight: bold;
+}
+
+section {
+    width: 90%;
+    margin: 20px auto;
+    background: white;
+    padding: 18px;
+    border-radius: 12px;
+    box-shadow: 0 0 8px #cecece;
+}
+
+.right-img {
+    float: right;
+    width: 220px;
+    margin-left: 20px;
+    border-radius: 10px;
+}
